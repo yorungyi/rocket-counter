@@ -1405,6 +1405,40 @@
   "mega": false
  },
  {
+  "id": "CLEFABLE_MEGA",
+  "base": "CLEFABLE",
+  "dex": 36,
+  "ko": "메가픽시",
+  "en": "Mega Clefable",
+  "atk": 253,
+  "def": 205,
+  "sta": 216,
+  "types": [
+   "FAIRY",
+   "FLYING"
+  ],
+  "fast": [
+   "CHARGE_BEAM_FAST",
+   "ZEN_HEADBUTT_FAST",
+   "CHARM_FAST",
+   "FAIRY_WIND_FAST",
+   "POUND_FAST"
+  ],
+  "charged": [
+   "DAZZLING_GLEAM",
+   "PSYCHIC",
+   "MOONBLAST",
+   "METEOR_MASH",
+   "SWIFT",
+   "DRAINING_KISS"
+  ],
+  "elite": [
+   "POUND_FAST"
+  ],
+  "cls": null,
+  "mega": true
+ },
+ {
   "id": "VULPIX",
   "base": "VULPIX",
   "dex": 37,
@@ -6534,35 +6568,6 @@
  },
  {
   "id": "CROBAT",
-  "base": "CROBAT",
-  "dex": 169,
-  "ko": "크로뱃",
-  "en": "Crobat",
-  "atk": 194,
-  "def": 178,
-  "sta": 198,
-  "types": [
-   "POISON",
-   "FLYING"
-  ],
-  "fast": [
-   "AIR_SLASH_FAST",
-   "BITE_FAST",
-   "GUST_FAST"
-  ],
-  "charged": [
-   "SHADOW_BALL",
-   "AIR_CUTTER",
-   "SLUDGE_BOMB",
-   "POISON_FANG",
-   "CROSS_POISON"
-  ],
-  "elite": [],
-  "cls": null,
-  "mega": false
- },
- {
-  "id": "CROBAT_HALLOWEEN_2026_01",
   "base": "CROBAT",
   "dex": 169,
   "ko": "크로뱃",
@@ -34317,63 +34322,11 @@
   "mega": false
  },
  {
-  "id": "POLTEAGEIST_A_HALLOWEEN_2026_01",
-  "base": "POLTEAGEIST",
-  "dex": 855,
-  "ko": "포트데스",
-  "en": "Polteageist",
-  "atk": 248,
-  "def": 189,
-  "sta": 155,
-  "types": [
-   "GHOST"
-  ],
-  "fast": [
-   "ASTONISH_FAST",
-   "SUCKER_PUNCH_FAST",
-   "HEX_FAST"
-  ],
-  "charged": [
-   "SHADOW_BALL",
-   "DARK_PULSE",
-   "PSYCHIC"
-  ],
-  "elite": [],
-  "cls": null,
-  "mega": false
- },
- {
   "id": "POLTEAGEIST_ANTIQUE",
   "base": "POLTEAGEIST",
   "dex": 855,
   "ko": "포트데스 (진작폼)",
   "en": "Polteageist (Antique Form)",
-  "atk": 248,
-  "def": 189,
-  "sta": 155,
-  "types": [
-   "GHOST"
-  ],
-  "fast": [
-   "ASTONISH_FAST",
-   "SUCKER_PUNCH_FAST",
-   "HEX_FAST"
-  ],
-  "charged": [
-   "SHADOW_BALL",
-   "DARK_PULSE",
-   "PSYCHIC"
-  ],
-  "elite": [],
-  "cls": null,
-  "mega": false
- },
- {
-  "id": "POLTEAGEIST_P_HALLOWEEN_2026_01",
-  "base": "POLTEAGEIST",
-  "dex": 855,
-  "ko": "포트데스",
-  "en": "Polteageist",
   "atk": 248,
   "def": 189,
   "sta": 155,
