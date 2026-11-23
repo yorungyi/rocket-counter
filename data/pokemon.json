@@ -17523,9 +17523,12 @@
    "ZAP_CANNON",
    "WILD_CHARGE",
    "FLASH_CANNON",
-   "MIRROR_SHOT"
+   "MIRROR_SHOT",
+   "MAGNET_BOMB"
   ],
-  "elite": [],
+  "elite": [
+   "MAGNET_BOMB"
+  ],
   "cls": null,
   "mega": false
  },
