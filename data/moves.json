@@ -2645,6 +2645,15 @@
   "duration": 3000,
   "kind": "charged"
  },
+ "KOWTOW_CLEAVE": {
+  "ko": "도각참",
+  "en": "Kowtow Cleave",
+  "type": "DARK",
+  "power": 85,
+  "energy": -50,
+  "duration": 2000,
+  "kind": "charged"
+ },
  "GLAIVE_RUSH": {
   "ko": "대검돌격",
   "en": "Glaive Rush",

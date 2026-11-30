@@ -38586,9 +38586,12 @@
    "IRON_HEAD",
    "X_SCISSOR",
    "FOCUS_BLAST",
-   "FOUL_PLAY"
+   "FOUL_PLAY",
+   "KOWTOW_CLEAVE"
   ],
-  "elite": [],
+  "elite": [
+   "KOWTOW_CLEAVE"
+  ],
   "cls": null,
   "mega": false
  },
