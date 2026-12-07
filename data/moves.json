@@ -287,6 +287,15 @@
   "duration": 500,
   "kind": "fast"
  },
+ "WATERFALL_FAST": {
+  "ko": "폭포오르기",
+  "en": "Waterfall",
+  "type": "WATER",
+  "power": 13,
+  "energy": 7,
+  "duration": 1000,
+  "kind": "fast"
+ },
  "ICE_BEAM": {
   "ko": "냉동빔",
   "en": "Ice Beam",
@@ -1160,6 +1169,15 @@
   "duration": 2500,
   "kind": "charged"
  },
+ "MYSTICAL_FIRE": {
+  "ko": "매지컬플레임",
+  "en": "Mystical Fire",
+  "type": "FIRE",
+  "power": 60,
+  "energy": -33,
+  "duration": 2000,
+  "kind": "charged"
+ },
  "WEATHER_BALL_FIRE": {
   "ko": "웨더볼",
   "en": "Weather Ball",
@@ -1844,15 +1862,6 @@
   "duration": 4000,
   "kind": "charged"
  },
- "WATERFALL_FAST": {
-  "ko": "폭포오르기",
-  "en": "Waterfall",
-  "type": "WATER",
-  "power": 13,
-  "energy": 7,
-  "duration": 1000,
-  "kind": "fast"
- },
  "HIDDEN_POWER_FAST": {
   "ko": "잠재파워",
   "en": "Hidden Power",
@@ -2204,15 +2213,6 @@
   "duration": 4000,
   "kind": "charged"
  },
- "MYSTICAL_FIRE": {
-  "ko": "매지컬플레임",
-  "en": "Mystical Fire",
-  "type": "FIRE",
-  "power": 60,
-  "energy": -33,
-  "duration": 2000,
-  "kind": "charged"
- },
  "WEATHER_BALL_ROCK": {
   "ko": "웨더볼",
   "en": "Weather Ball",
@@ -2473,6 +2473,15 @@
   "energy": -50,
   "duration": 2500,
   "kind": "charged"
+ },
+ "SOAK_FAST": {
+  "ko": "물붓기",
+  "en": "Soak",
+  "type": "WATER",
+  "power": 6,
+  "energy": 18,
+  "duration": 1000,
+  "kind": "fast"
  },
  "CLANGING_SCALES": {
   "ko": "스케일노이즈",
