@@ -1,5 +1,5 @@
-/* 로켓단 대응기 서비스워커 — 빌드 202612070143 */
-const CACHE = 'rocket-counter-202612070143';
+/* 로켓단 대응기 서비스워커 — 빌드 202612140853 */
+const CACHE = 'rocket-counter-202612140853';
 const ASSETS = [
   './', './index.html', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png',
