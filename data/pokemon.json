@@ -18063,6 +18063,33 @@
   "mega": false
  },
  {
+  "id": "FROSLASS_MEGA",
+  "base": "FROSLASS",
+  "dex": 478,
+  "ko": "메가눈여아",
+  "en": "Mega Froslass",
+  "atk": 289,
+  "def": 194,
+  "sta": 172,
+  "types": [
+   "ICE",
+   "GHOST"
+  ],
+  "fast": [
+   "POWDER_SNOW_FAST",
+   "HEX_FAST"
+  ],
+  "charged": [
+   "AVALANCHE",
+   "CRUNCH",
+   "SHADOW_BALL",
+   "TRIPLE_AXEL"
+  ],
+  "elite": [],
+  "cls": null,
+  "mega": true
+ },
+ {
   "id": "ROTOM",
   "base": "ROTOM",
   "dex": 479,
